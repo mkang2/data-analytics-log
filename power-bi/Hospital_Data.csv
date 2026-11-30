@@ -1,0 +1,32 @@
+
+Patient_ID,Patient_Name,Age,Gender,Blood_Group,City,Admission_Date,Discharge_Date,Department,Diagnosis,Doctor_Name,Treatment,Room_Type,Admission_Type,Length_of_Stay,Billing_Amount,Insurance_Provider,Payment_Status,Patient_Rating
+P001,John Smith,45,Male,O+,New York,2026-01-03,2026-01-07,Cardiology,Heart Disease,Dr. Brown,Medication,Private,Emergency,4,12500,Blue Cross,Paid,5
+P002,Emma Wilson,32,Female,A+,Boston,2026-01-05,2026-01-08,Neurology,Migraine,Dr. Davis,Medication,General,Elective,3,4500,Aetna,Paid,4
+P003,Michael Lee,61,Male,B+,Chicago,2026-01-07,2026-01-15,Orthopedics,Fracture,Dr. Wilson,Surgery,ICU,Urgent,8,22000,UnitedHealth,Pending,3
+P004,Sophia Taylor,28,Female,AB+,Dallas,2026-01-09,2026-01-12,Pediatrics,Asthma,Dr. Miller,Medication,General,Urgent,3,3800,Cigna,Paid,5
+P005,James Anderson,55,Male,O-,Houston,2026-01-11,2026-01-18,Cardiology,Hypertension,Dr. Brown,Medication,Private,Elective,7,9800,Blue Cross,Partial,4
+P006,Olivia Martin,39,Female,A-,Miami,2026-01-13,2026-01-17,Oncology,Cancer,Dr. Clark,Chemotherapy,Private,Urgent,4,18500,Aetna,Pending,3
+P007,William Thomas,70,Male,B-,Seattle,2026-01-15,2026-01-25,Orthopedics,Arthritis,Dr. Wilson,Physiotherapy,ICU,Emergency,10,25000,UnitedHealth,Paid,4
+P008,Ava Garcia,24,Female,O+,Denver,2026-01-17,2026-01-19,Pediatrics,Fever,Dr. Miller,Medication,General,Emergency,2,2200,Cigna,Paid,5
+P009,Robert Harris,48,Male,A+,Phoenix,2026-01-19,2026-01-24,Neurology,Stroke,Dr. Davis,Surgery,ICU,Emergency,5,19500,Blue Cross,Pending,2
+P010,Isabella Clark,34,Female,B+,Atlanta,2026-01-21,2026-01-25,Gynecology,Pregnancy,Dr. Adams,Normal Delivery,Private,Urgent,4,8500,Aetna,Paid,5
+P011,Ethan Lewis,52,Male,O+,Boston,2026-02-02,2026-02-06,Cardiology,Heart Disease,Dr. Brown,Surgery,ICU,Emergency,4,17500,UnitedHealth,Paid,4
+P012,Mia Robinson,29,Female,A+,Chicago,2026-02-04,2026-02-07,Dermatology,Skin Allergy,Dr. White,Medication,General,Elective,3,3200,Cigna,Paid,5
+P013,Daniel Walker,66,Male,B+,Dallas,2026-02-06,2026-02-14,Oncology,Cancer,Dr. Clark,Chemotherapy,Private,Urgent,8,28500,Blue Cross,Pending,3
+P014,Charlotte Young,42,Female,O-,Houston,2026-02-08,2026-02-12,Neurology,Migraine,Dr. Davis,Medication,General,Elective,4,5100,Aetna,Paid,4
+P015,Matthew Allen,58,Male,AB+,Miami,2026-02-10,2026-02-17,Orthopedics,Fracture,Dr. Wilson,Surgery,Private,Emergency,7,21000,UnitedHealth,Partial,3
+P016,Amelia King,31,Female,A-,Seattle,2026-02-12,2026-02-15,Gynecology,Pregnancy,Dr. Adams,Normal Delivery,Private,Urgent,3,9200,Cigna,Paid,5
+P017,David Wright,73,Male,O+,Denver,2026-02-14,2026-02-23,Cardiology,Hypertension,Dr. Brown,Medication,ICU,Urgent,9,16500,Blue Cross,Pending,2
+P018,Harper Scott,19,Female,B-,Phoenix,2026-02-16,2026-02-18,Pediatrics,Asthma,Dr. Miller,Medication,General,Emergency,2,2800,Aetna,Paid,4
+P019,Joseph Green,47,Male,A+,Atlanta,2026-02-18,2026-02-23,Dermatology,Skin Allergy,Dr. White,Medication,General,Elective,5,4100,Cigna,Paid,5
+P020,Evelyn Baker,63,Female,O+,New York,2026-02-20,2026-02-28,Oncology,Cancer,Dr. Clark,Chemotherapy,ICU,Urgent,8,32000,UnitedHealth,Partial,3
+P021,Samuel Adams,36,Male,B+,Boston,2026-03-02,2026-03-05,Neurology,Migraine,Dr. Davis,Medication,General,Elective,3,3900,Aetna,Paid,4
+P022,Abigail Nelson,51,Female,A+,Chicago,2026-03-04,2026-03-11,Cardiology,Heart Disease,Dr. Brown,Surgery,Private,Emergency,7,23000,Blue Cross,Pending,3
+P023,Henry Hill,68,Male,O-,Dallas,2026-03-06,2026-03-15,Orthopedics,Arthritis,Dr. Wilson,Physiotherapy,ICU,Urgent,9,19800,UnitedHealth,Paid,4
+P024,Emily Mitchell,27,Female,AB+,Houston,2026-03-08,2026-03-11,Gynecology,Pregnancy,Dr. Adams,Normal Delivery,Private,Urgent,3,8700,Cigna,Paid,5
+P025,Alexander Perez,44,Male,O+,Miami,2026-03-10,2026-03-14,Dermatology,Skin Allergy,Dr. White,Medication,General,Elective,4,3600,Aetna,Partial,4
+P026,Grace Roberts,59,Female,A-,Seattle,2026-03-12,2026-03-20,Oncology,Cancer,Dr. Clark,Chemotherapy,Private,Urgent,8,27000,Blue Cross,Pending,2
+P027,Benjamin Turner,33,Male,B+,Denver,2026-03-14,2026-03-17,Pediatrics,Asthma,Dr. Miller,Medication,General,Emergency,3,3100,Cigna,Paid,5
+P028,Lily Phillips,46,Female,O+,Phoenix,2026-03-16,2026-03-21,Neurology,Stroke,Dr. Davis,Surgery,ICU,Emergency,5,20500,UnitedHealth,Pending,3
+P029,Lucas Campbell,62,Male,A+,Atlanta,2026-03-18,2026-03-25,Cardiology,Hypertension,Dr. Brown,Medication,Private,Urgent,7,11200,Aetna,Paid,4
+P030,Chloe Parker,25,Female,B-,New York,2026-03-20,2026-03-23,Pediatrics,Fever,Dr. Miller,Medication,General,Emergency,3,2500,Cigna,Paid,5
